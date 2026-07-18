@@ -6,7 +6,7 @@ The system leverages a multi-agent orchestration architecture to run semantic ch
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 *   **Multi-Format Document Ingestion**: Ingest and process plain text, Microsoft Word documents (`.docx`), and PDF files (`.pdf`) using robust server-side parsing.
 *   **Hierarchical Priority Tiers & Recency Weights**: Apply user-defined priority levels (High, Medium, Low) and publication dates to sources to inform the credibility scoring model.
@@ -22,7 +22,7 @@ The system leverages a multi-agent orchestration architecture to run semantic ch
 
 ---
 
-## 🛠️ Architecture
+##  Architecture
 
 ```
                        ┌─────────────────────────┐
@@ -45,7 +45,7 @@ The system leverages a multi-agent orchestration architecture to run semantic ch
 
 ---
 
-## 📦 Project Structure
+##  Project Structure
 
 *   `src/`: React frontend source code (components, styles, states, types).
 *   `server.ts`: Full-stack Express server acting as API gateway, document ingestion controller, and fallback orchestrator.
